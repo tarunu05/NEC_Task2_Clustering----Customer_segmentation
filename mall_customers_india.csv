@@ -1,0 +1,21 @@
+CustomerID,CustomerName,Gender,Age,Annual Income (₹),Spending Score
+1,Harika,Female,19,1200000,39
+2,Priya,Female,21,1400000,81
+3,Rahul,Male,20,1500000,6
+4,Anjali,Female,23,1800000,77
+5,Kiran,Male,31,2200000,40
+6,Sneha,Female,22,2500000,76
+7,Vishal,Male,35,3000000,6
+8,Divya,Female,23,3200000,94
+9,Ramesh,Male,64,3500000,3
+10,Kavya,Female,30,4000000,72
+11,Arjun,Male,35,4500000,14
+12,Pooja,Female,24,4800000,99
+13,Suresh,Male,58,5200000,15
+14,Deepika,Female,24,5500000,77
+15,Mahesh,Male,37,6000000,13
+16,Swathi,Female,22,6500000,79
+17,Naveen,Male,35,7000000,35
+18,Meghana,Female,20,7500000,66
+19,Rajesh,Male,52,8000000,29
+20,Varun,Male,35,8500000,98
